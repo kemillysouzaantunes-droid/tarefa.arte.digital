@@ -1,5 +1,5 @@
 
-/* Configurações gerais */
+/* CONFIGURAÇÕES GERAIS */
 
 * {
     margin: 0;
@@ -12,9 +12,10 @@ body {
     background-color: #eaf5e9;
     color: #263b2b;
     line-height: 1.6;
+    transition: background-color 0.3s, color 0.3s;
 }
 
-/* Cabeçalho */
+/* CABEÇALHO */
 
 header {
     background-color: #286b45;
@@ -27,7 +28,7 @@ header h1 {
     margin-bottom: 15px;
 }
 
-/* Menu */
+/* MENU */
 
 nav {
     background-color: #174b31;
@@ -40,13 +41,14 @@ nav a {
     text-decoration: none;
     margin: 0 15px;
     font-weight: bold;
+    display: inline-block;
 }
 
 nav a:hover {
     color: #a8e6b0;
 }
 
-/* Conteúdo */
+/* CONTEÚDO */
 
 main {
     max-width: 1100px;
@@ -60,6 +62,7 @@ section {
     padding: 25px;
     border-radius: 12px;
     box-shadow: 0 3px 8px #00000015;
+    transition: background-color 0.3s, color 0.3s;
 }
 
 section h2 {
@@ -72,7 +75,7 @@ section p {
     text-align: justify;
 }
 
-/* Imagens */
+/* IMAGENS */
 
 figure {
     margin: 20px 0;
@@ -90,7 +93,7 @@ figcaption {
     margin-top: 8px;
 }
 
-/* Botões de curtir */
+/* BOTÕES DE CURTIR */
 
 .curtir {
     background-color: #286b45;
@@ -100,13 +103,15 @@ figcaption {
     border-radius: 8px;
     cursor: pointer;
     font-size: 16px;
+    display: block;
+    margin: 20px auto;
 }
 
 .curtir:hover {
     background-color: #174b31;
 }
 
-/* Curiosidades */
+/* CURIOSIDADES */
 
 .cards-curiosidades {
     display: flex;
@@ -127,7 +132,7 @@ figcaption {
     margin-bottom: 10px;
 }
 
-/* Galeria */
+/* GALERIA */
 
 .galeria {
     display: flex;
@@ -145,7 +150,7 @@ figcaption {
     width: 100%;
 }
 
-/* Rodapé */
+/* RODAPÉ */
 
 footer {
     background-color: #174b31;
@@ -155,7 +160,7 @@ footer {
     margin-top: 30px;
 }
 
-/* Botão de tema */
+/* BOTÃO DE TEMA */
 
 .btn-tema {
     position: fixed;
@@ -169,9 +174,14 @@ footer {
     height: 50px;
     font-size: 22px;
     cursor: pointer;
+    z-index: 1000;
 }
 
-/* Tema escuro */
+.btn-tema:hover {
+    background-color: #174b31;
+}
+
+/* TEMA ESCURO */
 
 body.tema-escuro {
     background-color: #222;
@@ -211,9 +221,18 @@ body.tema-escuro a {
     color: #a8e6b0;
 }
 
-/* Adaptação para celulares */
+body.tema-escuro figcaption {
+    color: #ddd;
+}
+
+/* ADAPTAÇÃO PARA CELULARES */
 
 @media (max-width: 600px) {
+
+    main {
+        width: 100%;
+        padding: 10px;
+    }
 
     nav a {
         display: inline-block;
@@ -230,6 +249,10 @@ body.tema-escuro a {
 
     .galeria {
         flex-direction: column;
+    }
+
+    section {
+        padding: 18px;
     }
 
 }
